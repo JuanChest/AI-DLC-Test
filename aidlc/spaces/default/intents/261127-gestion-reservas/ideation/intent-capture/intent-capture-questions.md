@@ -122,6 +122,7 @@ X. Other (please specify)
 - Documento del proyecto: es la especificación; esta primera versión cubre lo confirmado en Q10 y Q11 (Q9, Q13)
 - En esta primera versión entran: reglas de reserva (aforo limitado, restricción de edad y límite de entradas por persona), pago en línea dentro de la plataforma, entrada con código QR único con validación por escaneo el día del evento, y panel de administración con usuarios, roles, configuración, moderación de eventos y logs de auditoría (Q10)
 - Roles del sistema: organizador, cliente/usuario, escaneador y administrador (Q11)
+- Autenticación de usuarios (registro e inicio de sesión): dentro de esta primera versión (Q16)
 - Alcance del trabajo elegido para este flujo: mvp
 - Supuestos: ninguno pendiente; los 4 supuestos anteriores se resolvieron con Q12–Q15
 
@@ -238,3 +239,16 @@ E. Not identified
 X. Other (please specify)
 
 [Answer]: B
+
+## Q16. [Alcance] Autenticación de usuarios
+
+La descripción inicial pide explícitamente autenticación. ¿El acceso/autenticación de usuarios (registro e inicio de sesión) entra en esta primera versión?
+
+A. Sí, entra: registro e inicio de sesión de usuarios
+B. No entra en esta primera versión; se aplaza
+C. Solo el registro de usuarios, sin inicio de sesión todavía
+D. Not yet defined
+E. Not identified
+X. Other (please specify)
+
+[Answer]: A
